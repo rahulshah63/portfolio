@@ -71,8 +71,16 @@ export const work: Role[] = [
 	{
 		company: 'iBriz.ai',
 		url: 'https://ibriz.ai',
+		title: 'Software engineer',
+		period: 'May 2022 - Jun 2024',
+		summary:
+			'Built Wonderland, a 3D Web3 game, with Three.js and a microservice architecture.',
+	},
+	{
+		company: 'iBriz.ai',
+		url: 'https://ibriz.ai',
 		title: 'Frontend intern',
-		period: 'Mar 2022 - Jul 2022',
+		period: 'Mar 2022 - Apr 2022',
 		summary:
 			'Frontend for the ICE Crowd Loan and Airdrop, using the Polkadot SDK for interoperability across the ICE and SNOW blockchain ecosystem.',
 	},
