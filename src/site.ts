@@ -53,12 +53,12 @@ export const work: Role[] = [
 			'A 2D strategy Web3 game with on-chain assets, built with Phaser and MUD. Sea navigation and real-world map gameplay.',
 	},
 	{
-		company: 'Venture23',
+		company: 'Venture23 (formerly iBriz.ai)',
 		url: 'https://www.venture23.io',
 		title: 'Full-stack and blockchain engineer',
-		period: 'Aug 2022 - Jul 2025',
+		period: 'May 2022 - Jul 2025',
 		summary:
-			'Frontend, backend and smart contracts across Sui, Aleo, Icon and EVM for Anichess, Gangstaverse and Vendetta. Aleo bridging (Verulink) and lending (Verulend), and real-time game systems with Three.js and WebSockets.',
+			'Frontend, backend and smart contracts across Sui, Aleo, Icon and EVM for Anichess, Gangstaverse and Vendetta. Aleo bridging (Verulink) and lending (Verulend), and real-time game systems, including the 3D Web3 game Wonderland, with Three.js and WebSockets.',
 	},
 	{
 		company: 'LIS Nepal',
@@ -71,16 +71,8 @@ export const work: Role[] = [
 	{
 		company: 'iBriz.ai',
 		url: 'https://ibriz.ai',
-		title: 'Software engineer',
-		period: 'May 2022 - Jun 2024',
-		summary:
-			'Built Wonderland, a 3D Web3 game, with Three.js and a microservice architecture.',
-	},
-	{
-		company: 'iBriz.ai',
-		url: 'https://ibriz.ai',
 		title: 'Frontend intern',
-		period: 'Mar 2022 - Apr 2022',
+		period: 'Mar 2022 - May 2022',
 		summary:
 			'Frontend for the ICE Crowd Loan and Airdrop, using the Polkadot SDK for interoperability across the ICE and SNOW blockchain ecosystem.',
 	},
