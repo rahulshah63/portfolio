@@ -48,6 +48,7 @@ export const work: Role[] = [
 	{
 		company: 'Infinite Seas',
 		url: 'https://infiniteseas.io',
+		title: 'Full-stack game developer',
 		period: 'Jul 2024 - Aug 2024',
 		summary:
 			'A 2D strategy Web3 game with on-chain assets, built with Phaser and MUD. Sea navigation and real-world map gameplay.',
