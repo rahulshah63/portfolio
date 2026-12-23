@@ -34,7 +34,7 @@ export const work: Role[] = [
 	{
 		company: 'Elitra',
 		url: 'https://elitra.xyz',
-		period: 'Jul 2025 - Present',
+		period: 'Jul 2025 - Oct 2026',
 		summary:
 			'Onchain asset management, from NAV tracking of third-party vaults to personal finance. Modular execution units for DCA, swaps, buys and sells across stocks, crypto and commodities, with AI-recommended portfolio actions.',
 	},
